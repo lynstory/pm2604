@@ -3,7 +3,10 @@
     "allow": [
       "Bash(git merge *)",
       "Bash(claude mcp *)",
-      "Bash(npx ctx7 *)"
+      "Bash(npx ctx7 *)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "mcp__context7"
     ]
   }
 }
